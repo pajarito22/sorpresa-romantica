@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tengo algo que preguntarte...</title>
+    <link rel="icon" type="image/png" href="favicon.png">
+
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <main class="contenedor">
+
+        <audio id="musica-fondo" loop>
+    <source src="musica.mp3" type="audio/mpeg">
+</audio>
+
+<button id="control-musica">⏸️ Pausar música</button>
+
+        <span class="decoracion">♡</span>
+
+        <p class="subtitulo">UNA PEQUEÑA SORPRESA</p>
+
+        <h1>Tengo algo que preguntarte...</h1>
+
+        <p class="descripcion">
+            Preparé algo pequeño para ti.
+            Cada día descubrirás una parte
+            de esta pequeña sorpresa.
+        </p>
+
+        <div class="fecha">
+            20 — 25 de diciembre
+        </div>
+
+       
+<div class="contenido-pista">
+
+    <h2 id="titulo-pista">Una pequeña sorpresa ❤️</h2>
+
+    <p id="mensaje-pista">
+        Cada día habrá algo nuevo por descubrir.
+    </p>
+
+    <div id="calendario"></div>
+
+    <button id="boton" disabled>Próximamente ❤️</button>
+
+    <!-- SORPRESA FINAL -->
+
+    <div id="sorpresa-final" hidden>
+
+        <h2>Hay algo que quiero preguntarte... ❤️</h2>
+
+       
+<div class="osito">
+
+    <img src="osito.png" alt="Osito sosteniendo un corazón">
+
+    <button id="corazon-osito" aria-label="Abrir la carta">
+    </button>
+
+</div>
+
+
+        <p>Toca mi corazón para descubrir tu sorpresa.</p>
+
+        <div id="carta" hidden>
+
+            <h2>Una pregunta especial 💌</h2>
+
+            <p id="mensaje-final">
+                Me gusta conocerte, disfruto compartir contigo
+                y quisiera descubrir qué puede llegar a pasar entre nosotros.
+            </p>
+
+            <h2>¿Quieres ser mi novia?</h2>
+
+            <button id="respuesta-si">¡Sí, quiero! ❤️</button>
+
+            <button id="respuesta-pensarlo">Quiero pensarlo 💗</button>
+
+        </div>
+
+        <div id="respuesta-final" hidden></div>
+
+    </div>
+
+</div>
+
+
+
+        <p class="pie">
+            Hay cosas que es mejor descubrir poco a poco.
+        </p>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
